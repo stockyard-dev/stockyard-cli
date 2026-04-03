@@ -1,0 +1,4 @@
+stockyard
+dist/
+*.exe
+.DS_Store

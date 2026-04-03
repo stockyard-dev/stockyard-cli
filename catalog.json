@@ -1,0 +1,1202 @@
+[
+  {
+    "name": "Agora",
+    "slug": "agora",
+    "description": "Create polls, share a link, collect votes, see results. No Typeform, no SurveyMonkey. For teams making decisions, communities gathering opinions.",
+    "default_port": 1007,
+    "repo": "stockyard-dev/stockyard-agora",
+    "category": "creator"
+  },
+  {
+    "name": "Almanac",
+    "slug": "almanac",
+    "description": "Write daily entries, tag them, search them, review past entries on this day. No Day One cloud sync, no subscription, no vendor access to your private",
+    "default_port": 8830,
+    "repo": "stockyard-dev/stockyard-almanac",
+    "category": "personal"
+  },
+  {
+    "name": "Almanac III",
+    "slug": "almanac3",
+    "description": "Document every database table, column, and relationship. The thing data teams build in Confluence and instantly let go stale.",
+    "default_port": 1014,
+    "repo": "stockyard-dev/stockyard-almanac3",
+    "category": "developer"
+  },
+  {
+    "name": "Announcements",
+    "slug": "announcements",
+    "description": "Post company-wide announcements, team updates, and policy changes. Everyone sees them, you track who read them. Replaces the all-hands email nobody re",
+    "default_port": 9750,
+    "repo": "stockyard-dev/stockyard-announcements",
+    "category": "operations"
+  },
+  {
+    "name": "Apothecary",
+    "slug": "apothecary",
+    "description": "Log medications, symptoms, measurements, appointments. Your health data on your hardware. No app with a $10/mo subscription and a privacy policy you h",
+    "default_port": 1020,
+    "repo": "stockyard-dev/stockyard-apothecary",
+    "category": "personal"
+  },
+  {
+    "name": "Archive",
+    "slug": "archive",
+    "description": "Save web pages, PDFs, and articles for permanent offline access. Full-text search across everything. Your Pocket without Pocket's servers having your",
+    "default_port": 9250,
+    "repo": "stockyard-dev/stockyard-archive",
+    "category": "personal"
+  },
+  {
+    "name": "Archivist",
+    "slug": "archivist",
+    "description": "Upload PDFs, images, and text files, tag them, search the contents. Your own Dropbox Paper without Dropbox. Contracts, receipts, certificates \u2014 owned",
+    "default_port": 1019,
+    "repo": "stockyard-dev/stockyard-archivist",
+    "category": "personal"
+  },
+  {
+    "name": "Assay",
+    "slug": "assay",
+    "description": "Define API test cases with expected status codes, headers, and body assertions. Run them on a schedule, alert on failures. Postman Collections without",
+    "default_port": 9130,
+    "repo": "stockyard-dev/stockyard-assay",
+    "category": "developer"
+  },
+  {
+    "name": "Assay II",
+    "slug": "assay2",
+    "description": "Define expected request and response shapes, run them against your API on a schedule, alert when the contract breaks. Catches breaking changes before",
+    "default_port": 9980,
+    "repo": "stockyard-dev/stockyard-assay2",
+    "category": "developer"
+  },
+  {
+    "name": "Assayer",
+    "slug": "assayer",
+    "description": "Log your MRR, track churn, visualize growth, forecast runway. For bootstrapped founders who want real revenue metrics without paying Baremetrics $50/m",
+    "default_port": 9830,
+    "repo": "stockyard-dev/stockyard-assayer",
+    "category": "finance"
+  },
+  {
+    "name": "Bandolier",
+    "slug": "bandolier",
+    "description": "Store env vars per environment, track changes over time, see who changed what and when. The audit trail for your config that nobody else builds.",
+    "default_port": 9990,
+    "repo": "stockyard-dev/stockyard-bandolier",
+    "category": "developer"
+  },
+  {
+    "name": "Barrage",
+    "slug": "barrage",
+    "description": "Define load test scenarios, ramp up concurrent users, see p50/p95/p99 latency in real time. Run it from your own network, against your own services, w",
+    "default_port": 8600,
+    "repo": "stockyard-dev/stockyard-barrage",
+    "category": "developer"
+  },
+  {
+    "name": "Bellringer",
+    "slug": "bellringer",
+    "description": "Send web push notifications to your users without Firebase. VAPID keys, subscription management, delivery tracking. For apps that need push without Go",
+    "default_port": 1005,
+    "repo": "stockyard-dev/stockyard-bellringer",
+    "category": "developer"
+  },
+  {
+    "name": "Bellwether",
+    "slug": "bellwether",
+    "description": "Check URLs, TCP ports, and DNS records on a schedule. Get alerted when they fail. See historical uptime. Better Uptime without the $20/mo for somethin",
+    "default_port": 9180,
+    "repo": "stockyard-dev/stockyard-bellwether",
+    "category": "operations"
+  },
+  {
+    "name": "Billfold",
+    "slug": "billfold",
+    "description": "Create invoices, send them by email, track payment status, generate PDF receipts. The freelancer's FreshBooks without the $15/mo subscription.",
+    "default_port": 9070,
+    "repo": "stockyard-dev/stockyard-billfold",
+    "category": "finance"
+  },
+  {
+    "name": "Billfold II",
+    "slug": "billfold2",
+    "description": "Track billable hours by client, generate invoices automatically, send payment reminders, log payments received. The freelancer stack in one binary.",
+    "default_port": 0,
+    "repo": "stockyard-dev/stockyard-billfold2",
+    "category": "developer"
+  },
+  {
+    "name": "Books",
+    "slug": "books",
+    "description": "Record transactions, categorize them, reconcile accounts, generate monthly reports. Wave Accounting without Wave having access to your business financ",
+    "default_port": 9200,
+    "repo": "stockyard-dev/stockyard-books",
+    "category": "finance"
+  },
+  {
+    "name": "Bounty",
+    "slug": "bounty",
+    "description": "Create issues, triage them, assign them, track resolution. GitHub Issues but on your own server for repos that shouldn't be on GitHub or teams who wan",
+    "default_port": 9320,
+    "repo": "stockyard-dev/stockyard-bounty",
+    "category": "developer"
+  },
+  {
+    "name": "Brand",
+    "slug": "brand",
+    "description": "SHA-256 hash-chained audit log with chain verification and evidence export. 10,000 events/mo free. Pro at $4.99/mo for unlimited events and policy templates.",
+    "default_port": 9999,
+    "repo": "stockyard-dev/stockyard-brand",
+    "category": "operations"
+  },
+  {
+    "name": "Brander",
+    "slug": "brander",
+    "description": "Upload logos, color palettes, fonts, and brand guidelines. Share a link to the right asset instantly. No more 'can you send me the logo?' Slack messag",
+    "default_port": 8710,
+    "repo": "stockyard-dev/stockyard-brander",
+    "category": "creator"
+  },
+  {
+    "name": "Branding Iron",
+    "slug": "brandingiron",
+    "description": "Write release notes, publish them to a changelog page, notify subscribers by email. Your public-facing changelog without the $29/mo Beamer or Headway",
+    "default_port": 8840,
+    "repo": "stockyard-dev/stockyard-brandingiron",
+    "category": "creator"
+  },
+  {
+    "name": "Broadside",
+    "slug": "broadside",
+    "description": "Write your release, log which journalists you contacted, track responses, manage follow-ups. PR agencies charge thousands for this workflow.",
+    "default_port": 1006,
+    "repo": "stockyard-dev/stockyard-broadside",
+    "category": "creator"
+  },
+  {
+    "name": "Campfire",
+    "slug": "campfire",
+    "description": "Post your daily standup, see what your team is working on, no meeting required. The Geekbot alternative for teams who want standups without Slack or a",
+    "default_port": 8850,
+    "repo": "stockyard-dev/stockyard-campfire",
+    "category": "operations"
+  },
+  {
+    "name": "Cartograph",
+    "slug": "cartograph",
+    "description": "Crawl your site, generate a sitemap.xml, audit for broken links, track page counts over time. The SEO health check tool that runs on a schedule and ke",
+    "default_port": 9230,
+    "repo": "stockyard-dev/stockyard-cartograph",
+    "category": "creator"
+  },
+  {
+    "name": "Cartridge",
+    "slug": "cartridge",
+    "description": "Store application config in a central UI instead of scattered env files. Version it, diff it, roll it back. The config management layer your apps have",
+    "default_port": 9280,
+    "repo": "stockyard-dev/stockyard-cartridge",
+    "category": "developer"
+  },
+  {
+    "name": "Cartwright",
+    "slug": "cartwright",
+    "description": "Connect to any SQLite database, drag and drop charts, share dashboards. Metabase requires Java and Postgres. This is one binary.",
+    "default_port": 1015,
+    "repo": "stockyard-dev/stockyard-cartwright",
+    "category": "developer"
+  },
+  {
+    "name": "Cellar",
+    "slug": "cellar",
+    "description": "Log bottles, vintages, tasting notes, valuations. Vivino is a social network. This is a private inventory.",
+    "default_port": 1022,
+    "repo": "stockyard-dev/stockyard-cellar",
+    "category": "personal"
+  },
+  {
+    "name": "Chalkboard",
+    "slug": "chalkboard",
+    "description": "Draw, add sticky notes, collaborate in real time over WebSocket. Miro for teams who need a whiteboard without sending brainstorming sessions to a SaaS",
+    "default_port": 8860,
+    "repo": "stockyard-dev/stockyard-chalkboard",
+    "category": "creator"
+  },
+  {
+    "name": "Chronicle",
+    "slug": "chronicle",
+    "description": "POST structured events from any service, search and filter them, build simple dashboards. Your own Loggly with no monthly bill based on GB ingested.",
+    "default_port": 8770,
+    "repo": "stockyard-dev/stockyard-chronicle",
+    "category": "operations"
+  },
+  {
+    "name": "Cipher",
+    "slug": "cipher",
+    "description": "Store credentials encrypted with AES-256, share vaults with teammates, access from any browser via the web UI. Bitwarden without the hosted option \u2014 f",
+    "default_port": 8870,
+    "repo": "stockyard-dev/stockyard-cipher",
+    "category": "personal"
+  },
+  {
+    "name": "Codex",
+    "slug": "codex",
+    "description": "Save code snippets with tags, search instantly, share links to teammates. The private Gist you can run yourself. Never lose a useful snippet in Slack",
+    "default_port": 8650,
+    "repo": "stockyard-dev/stockyard-codex",
+    "category": "developer"
+  },
+  {
+    "name": "Concierge",
+    "slug": "concierge",
+    "description": "Define onboarding steps per product tier, embed them in your app via script tag, track completion per user. Appcues charges $249/mo for this.",
+    "default_port": 1012,
+    "repo": "stockyard-dev/stockyard-concierge",
+    "category": "creator"
+  },
+  {
+    "name": "Conduit",
+    "slug": "conduit",
+    "description": "Define a source, define a destination, define a schedule. Syncs data between any two HTTP endpoints on a cron. No Zapier, no Make, no cloud middleware",
+    "default_port": 9690,
+    "repo": "stockyard-dev/stockyard-conduit",
+    "category": "developer"
+  },
+  {
+    "name": "Consortium",
+    "slug": "consortium",
+    "description": "Track every vendor relationship \u2014 contacts, contracts, SLAs, renewal dates, performance notes. The spreadsheet your operations person maintains, made",
+    "default_port": 9850,
+    "repo": "stockyard-dev/stockyard-consortium",
+    "category": "finance"
+  },
+  {
+    "name": "Corral",
+    "slug": "corral",
+    "description": "Capture, inspect, replay, and forward webhooks. 3 endpoints free. Pro at $0.99/mo for unlimited endpoints, longer retention, and retry logic.",
+    "default_port": 9999,
+    "repo": "stockyard-dev/stockyard-corral",
+    "category": "developer"
+  },
+  {
+    "name": "Courier",
+    "slug": "courier",
+    "description": "Post tasks and messages between team members, track completion, no email thread. Like a minimal internal ticketing system for small teams who find Jir",
+    "default_port": 9770,
+    "repo": "stockyard-dev/stockyard-courier",
+    "category": "operations"
+  },
+  {
+    "name": "Covenant",
+    "slug": "covenant",
+    "description": "Write policies, version them, require team acknowledgment, track who's read what. SOC 2 prep without the $2,000/mo compliance SaaS.",
+    "default_port": 9300,
+    "repo": "stockyard-dev/stockyard-covenant",
+    "category": "operations"
+  },
+  {
+    "name": "Crossroads",
+    "slug": "crossroads",
+    "description": "Create short links, track clicks by location and referrer, set expiry dates, protect with passwords. Bitly without Bitly having a database of every li",
+    "default_port": 8780,
+    "repo": "stockyard-dev/stockyard-crossroads",
+    "category": "creator"
+  },
+  {
+    "name": "Crucible",
+    "slug": "crucible",
+    "description": "Define experiments, split traffic, collect results, calculate statistical significance. Optimizely starts at $50K/yr. This is a binary and a dashboard",
+    "default_port": 9650,
+    "repo": "stockyard-dev/stockyard-crucible",
+    "category": "developer"
+  },
+  {
+    "name": "Crucible II",
+    "slug": "crucible2",
+    "description": "Define review standards per language or project, attach them to PRs via webhook, track completion. The thing tech leads maintain in Notion and nobody",
+    "default_port": 9960,
+    "repo": "stockyard-dev/stockyard-crucible2",
+    "category": "developer"
+  },
+  {
+    "name": "Curator",
+    "slug": "curator",
+    "description": "Save recipes, plan a week of meals, generate a shopping list. The tool everyone builds in Notion and then abandons. Actually useful when the shopping",
+    "default_port": 9940,
+    "repo": "stockyard-dev/stockyard-curator",
+    "category": "personal"
+  },
+  {
+    "name": "Cutoff",
+    "slug": "cutoff",
+    "description": "Define rate limit rules per API key, IP, or user. Apply them in front of any HTTP service. Your own API gateway rate limiting without the $200/mo Apig",
+    "default_port": 8810,
+    "repo": "stockyard-dev/stockyard-cutoff",
+    "category": "developer"
+  },
+  {
+    "name": "Decisionlog",
+    "slug": "decisionlog",
+    "description": "Record important decisions, the context, the reasoning, and the outcome. Search back through your decision history. The tool that makes 'why did I dec",
+    "default_port": 9900,
+    "repo": "stockyard-dev/stockyard-decisionlog",
+    "category": "personal"
+  },
+  {
+    "name": "Deed",
+    "slug": "deed",
+    "description": "Log every software license, hardware asset, and domain you own. Track expiry dates, renewal costs, and ownership. The asset register that finance team",
+    "default_port": 9360,
+    "repo": "stockyard-dev/stockyard-deed",
+    "category": "finance"
+  },
+  {
+    "name": "Deposition",
+    "slug": "deposition",
+    "description": "Write audit records that can't be modified. Sign them with a key, verify the chain, export for compliance. The immutable audit trail that every regula",
+    "default_port": 9310,
+    "repo": "stockyard-dev/stockyard-deposition",
+    "category": "operations"
+  },
+  {
+    "name": "Dispatch",
+    "slug": "dispatch",
+    "description": "Route incoming tasks and requests to the right worker or queue based on rules. The dispatch layer your operations team needs for handling incoming wor",
+    "default_port": 8560,
+    "repo": "stockyard-dev/stockyard-dispatch",
+    "category": "developer"
+  },
+  {
+    "name": "Dividend",
+    "slug": "dividend",
+    "description": "Create referral codes, track signups, calculate commissions, export payout reports. Every SaaS eventually needs this. Rewardful charges $49/mo.",
+    "default_port": 9870,
+    "repo": "stockyard-dev/stockyard-dividend",
+    "category": "finance"
+  },
+  {
+    "name": "Dossier",
+    "slug": "dossier",
+    "description": "Store contacts, log interactions, set follow-up reminders, track deal history. HubSpot CRM but your contact data doesn't live in HubSpot's database.",
+    "default_port": 9080,
+    "repo": "stockyard-dev/stockyard-dossier",
+    "category": "finance"
+  },
+  {
+    "name": "Dowser",
+    "slug": "dowser",
+    "description": "Define expectations for your data \u2014 no nulls in this column, values in this range \u2014 run them on a schedule, alert on violations. Great Expectations wi",
+    "default_port": 1017,
+    "repo": "stockyard-dev/stockyard-dowser",
+    "category": "developer"
+  },
+  {
+    "name": "Drifter",
+    "slug": "drifter",
+    "description": "Connect to any SQLite database, browse tables, run queries, inspect schema. The lightweight Beekeeper Studio alternative that runs as a single binary",
+    "default_port": 8660,
+    "repo": "stockyard-dev/stockyard-drifter",
+    "category": "developer"
+  },
+  {
+    "name": "Drover",
+    "slug": "drover",
+    "description": "Enqueue jobs, process with workers, retry failures. Sidekiq without Ruby, BullMQ without Node. Single binary, $1.99/mo Pro.",
+    "default_port": 1001,
+    "repo": "stockyard-dev/stockyard-drover",
+    "category": "developer"
+  },
+  {
+    "name": "Embargo",
+    "slug": "embargo",
+    "description": "Toggle features per user, percentage rollout, or environment. No LaunchDarkly SDK, no $75/mo. Just a flag API you call and a dashboard to flip switche",
+    "default_port": 9150,
+    "repo": "stockyard-dev/stockyard-embargo",
+    "category": "developer"
+  },
+  {
+    "name": "Escrow",
+    "slug": "escrow",
+    "description": "Define multi-step approval workflows for any request \u2014 code deploys, budget spend, access grants. Your own ServiceNow approval layer without ServiceNo",
+    "default_port": 9330,
+    "repo": "stockyard-dev/stockyard-escrow",
+    "category": "operations"
+  },
+  {
+    "name": "Exchequer",
+    "slug": "exchequer",
+    "description": "Define budgets per department or project, log actuals, forecast end-of-period. The tool finance teams build in Excel, made into a proper application.",
+    "default_port": 9860,
+    "repo": "stockyard-dev/stockyard-exchequer",
+    "category": "finance"
+  },
+  {
+    "name": "Feedreader",
+    "slug": "feedreader",
+    "description": "Subscribe to RSS feeds, newsletters via email forwarding, and keyword alerts. Your own curated daily briefing, no algorithm, no ads.",
+    "default_port": 9920,
+    "repo": "stockyard-dev/stockyard-feedreader",
+    "category": "personal"
+  },
+  {
+    "name": "Fence",
+    "slug": "fence",
+    "description": "Encrypted team vault for API credentials. Issue scoped tokens, log every access, rotate keys without redeploying. 10 keys free, Pro at $4.99/mo.",
+    "default_port": 9999,
+    "repo": "stockyard-dev/stockyard-fence",
+    "category": "developer"
+  },
+  {
+    "name": "Gate",
+    "slug": "gate",
+    "description": "Reverse proxy with API key auth, session login, rate limiting, and access logs. 1 upstream free. Pro at $2.99/mo for unlimited upstreams and advanced controls.",
+    "default_port": 9999,
+    "repo": "stockyard-dev/stockyard-gate",
+    "category": "developer"
+  },
+  {
+    "name": "Gazette II",
+    "slug": "gazette2",
+    "description": "Leaders post updates, employees read them, reactions and comments. Replaces the all-hands email, the Confluence news page, and the Slack announcements",
+    "default_port": 1011,
+    "repo": "stockyard-dev/stockyard-gazette2",
+    "category": "operations"
+  },
+  {
+    "name": "Githost",
+    "slug": "githost",
+    "description": "Create repos, manage access, review PRs, track issues. Not GitLab (heavy), not Gitea (complex). Minimal, fast, one binary. For teams that can't use Gi",
+    "default_port": 9710,
+    "repo": "stockyard-dev/stockyard-githost",
+    "category": "developer"
+  },
+  {
+    "name": "Glossary",
+    "slug": "glossary",
+    "description": "Define your company's terminology, link related terms, publish a searchable glossary. The living document that onboards new hires and ends the 'what d",
+    "default_port": 9260,
+    "repo": "stockyard-dev/stockyard-glossary",
+    "category": "creator"
+  },
+  {
+    "name": "Granary",
+    "slug": "granary",
+    "description": "Upload files, get back a URL. S3-compatible API so your existing tooling works. Run it on any server with a disk. MinIO for teams who want something s",
+    "default_port": 9190,
+    "repo": "stockyard-dev/stockyard-granary",
+    "category": "developer"
+  },
+  {
+    "name": "Grapevine",
+    "slug": "grapevine",
+    "description": "Write answers to common questions, publish them internally, track which ones get viewed most. The thing that reduces 'can you explain how X works agai",
+    "default_port": 9800,
+    "repo": "stockyard-dev/stockyard-grapevine",
+    "category": "operations"
+  },
+  {
+    "name": "Grubstake",
+    "slug": "grubstake",
+    "description": "Create a campaign, accept pre-orders via Stripe, track backers and goals. The Kickstarter alternative for product launches that you control entirely.",
+    "default_port": 8800,
+    "repo": "stockyard-dev/stockyard-grubstake",
+    "category": "finance"
+  },
+  {
+    "name": "Handbook",
+    "slug": "handbook",
+    "description": "Write docs, organize them into spaces, search them. Notion for teams who want their internal knowledge base on their own server without per-seat prici",
+    "default_port": 9350,
+    "repo": "stockyard-dev/stockyard-handbook",
+    "category": "operations"
+  },
+  {
+    "name": "Headcount",
+    "slug": "headcount",
+    "description": "Track signups, logins, active users, and funnels. No cookie banners, no GDPR nightmares \u2014 your data stays on your server. Mixpanel for teams who can't",
+    "default_port": 8690,
+    "repo": "stockyard-dev/stockyard-headcount",
+    "category": "operations"
+  },
+  {
+    "name": "Hearthside",
+    "slug": "hearthside",
+    "description": "Run sprint retros, collect good/bad/improve items anonymously, vote on priorities, track action items. Every Agile team pays $5/user/mo for this.",
+    "default_port": 1008,
+    "repo": "stockyard-dev/stockyard-hearthside",
+    "category": "operations"
+  },
+  {
+    "name": "Homestead",
+    "slug": "homestead",
+    "description": "Track every server you run \u2014 hostname, OS, IP, installed services \u2014 and monitor their status. The CMDB that small teams actually use instead of a spre",
+    "default_port": 8880,
+    "repo": "stockyard-dev/stockyard-homestead",
+    "category": "operations"
+  },
+  {
+    "name": "Hub",
+    "slug": "hub",
+    "description": "Install, start, stop, and monitor all 150 Stockyard tools from a single dashboard. Set your license key once. 14MB binary.",
+    "default_port": 1001,
+    "repo": "stockyard-dev/stockyard-hub",
+    "category": "developer"
+  },
+  {
+    "name": "Inquest",
+    "slug": "inquest",
+    "description": "Declare incidents, assign responders, track timelines, write postmortems. Incident.io without the $8/user/mo. Your incident management process on your",
+    "default_port": 9340,
+    "repo": "stockyard-dev/stockyard-inquest",
+    "category": "operations"
+  },
+  {
+    "name": "Ironworks",
+    "slug": "ironworks",
+    "description": "Store compiled binaries, build outputs, and release artifacts. Download them by version. The thing between your CI and your deploy that everyone glues",
+    "default_port": 1000,
+    "repo": "stockyard-dev/stockyard-ironworks",
+    "category": "developer"
+  },
+  {
+    "name": "Lasso",
+    "slug": "lasso",
+    "description": "Shorten URLs, track clicks, manage redirects. Self-hosted Bitly alternative. Free tier for 50 links, Pro at $0.99/mo for unlimited links and analytics.",
+    "default_port": 9999,
+    "repo": "stockyard-dev/stockyard-lasso",
+    "category": "developer"
+  },
+  {
+    "name": "Ledger",
+    "slug": "ledger",
+    "description": "Track income, expenses, assets, and liabilities with real double-entry accounting. Generate P&L and balance sheets. QuickBooks Simple Start withou",
+    "default_port": 8900,
+    "repo": "stockyard-dev/stockyard-ledger",
+    "category": "finance"
+  },
+  {
+    "name": "Ledger II",
+    "slug": "ledger2",
+    "description": "Track income, expenses, net worth, and budgets. Link bank accounts via CSV import, categorize transactions, visualize trends. YNAB without YNAB's serv",
+    "default_port": 0,
+    "repo": "stockyard-dev/stockyard-ledger2",
+    "category": "developer"
+  },
+  {
+    "name": "Mailbag",
+    "slug": "mailbag",
+    "description": "Forward a copy of every email to Mailbag, search it instantly, never lose an important thread. The audit trail for your business communications, on yo",
+    "default_port": 8750,
+    "repo": "stockyard-dev/stockyard-mailbag",
+    "category": "operations"
+  },
+  {
+    "name": "Mainspring",
+    "slug": "mainspring",
+    "description": "Define cron jobs, run them, see logs, get alerted on failures. No server crontab editing, no Heroku Scheduler. One dashboard for every scheduled task",
+    "default_port": 9950,
+    "repo": "stockyard-dev/stockyard-mainspring",
+    "category": "developer"
+  },
+  {
+    "name": "Manifest",
+    "slug": "manifest",
+    "description": "Track every library, framework, and service your projects depend on. Know which versions are running where, get alerted on end-of-life dates and secur",
+    "default_port": 9160,
+    "repo": "stockyard-dev/stockyard-manifest",
+    "category": "developer"
+  },
+  {
+    "name": "Megaphone",
+    "slug": "megaphone",
+    "description": "Status page with subscriber notifications. Subscribers get email when status changes. For companies that need a proper incident communication channel.",
+    "default_port": 9780,
+    "repo": "stockyard-dev/stockyard-megaphone",
+    "category": "operations"
+  },
+  {
+    "name": "Meridian",
+    "slug": "meridian",
+    "description": "Combine your Trailhead habits, Sundial time tracking, Quiver reading list, and personal tools into one personal home screen. The glue layer for your p",
+    "default_port": 1024,
+    "repo": "stockyard-dev/stockyard-meridian",
+    "category": "personal"
+  },
+  {
+    "name": "Metrics",
+    "slug": "metrics",
+    "description": "Define counters and gauges via a simple HTTP API, visualize them in real time. Self-hosted Datadog for the one metric you actually care about today.",
+    "default_port": 9730,
+    "repo": "stockyard-dev/stockyard-metrics",
+    "category": "developer"
+  },
+  {
+    "name": "Mirage",
+    "slug": "mirage",
+    "description": "Define mock HTTP endpoints with expected responses, test your app against them, simulate error conditions and latency. The local service double every",
+    "default_port": 8590,
+    "repo": "stockyard-dev/stockyard-mirage",
+    "category": "all"
+  },
+  {
+    "name": "Muster",
+    "slug": "muster",
+    "description": "Log every deployment \u2014 what was deployed, when, by whom, to which environment. See the history of every service at a glance. The deploy log your ops t",
+    "default_port": 8910,
+    "repo": "stockyard-dev/stockyard-muster",
+    "category": "operations"
+  },
+  {
+    "name": "Notebook",
+    "slug": "notebook",
+    "description": "Write notes in Markdown, organize them in notebooks, search instantly. Obsidian without the sync subscription, hosted on your own server so your notes",
+    "default_port": 9370,
+    "repo": "stockyard-dev/stockyard-notebook",
+    "category": "personal"
+  },
+  {
+    "name": "Notify",
+    "slug": "notify",
+    "description": "Define message templates, send to lists via your own Twilio account or SMTP. Manage opt-ins and opt-outs. The notification layer every app eventually",
+    "default_port": 9760,
+    "repo": "stockyard-dev/stockyard-notify",
+    "category": "operations"
+  },
+  {
+    "name": "Ordnance",
+    "slug": "ordnance",
+    "description": "Point it at a repo or a list of packages, it checks against known CVE databases, reports vulnerabilities, runs on a schedule. The security check that",
+    "default_port": 9720,
+    "repo": "stockyard-dev/stockyard-ordnance",
+    "category": "developer"
+  },
+  {
+    "name": "Outfitter",
+    "slug": "outfitter",
+    "description": "Create onboarding checklists per role, assign them to new hires, track completion, collect e-signatures. BambooHR's onboarding module without the HR s",
+    "default_port": 0,
+    "repo": "stockyard-dev/stockyard-outfitter",
+    "category": "developer"
+  },
+  {
+    "name": "Outpost",
+    "slug": "outpost",
+    "description": "Check that your servers, APIs, and services are responding. Get alerted when they're not. Uptime Robot without the third party having a feed of your i",
+    "default_port": 8740,
+    "repo": "stockyard-dev/stockyard-outpost",
+    "category": "operations"
+  },
+  {
+    "name": "Paddock",
+    "slug": "paddock",
+    "description": "Define your services, set their status, let users subscribe for incident notifications. Self-hosted Statuspage.io alternative. Free tier for 3 components, Pro at $0.99/mo for unlimited.",
+    "default_port": 9999,
+    "repo": "stockyard-dev/stockyard-paddock",
+    "category": "operations"
+  },
+  {
+    "name": "Paddock II",
+    "slug": "paddock2",
+    "description": "Log your plants, watering schedules, growth notes, harvest yields. For serious gardeners who outgrew the notes app. Surprisingly large audience, compl",
+    "default_port": 1021,
+    "repo": "stockyard-dev/stockyard-paddock2",
+    "category": "personal"
+  },
+  {
+    "name": "Parcel",
+    "slug": "parcel",
+    "description": "Cache npm, PyPI, or Go module downloads locally. Air-gapped environments, faster installs, no dependency on public registries during CI. Your packages",
+    "default_port": 8670,
+    "repo": "stockyard-dev/stockyard-parcel",
+    "category": "developer"
+  },
+  {
+    "name": "Parcel Proxy",
+    "slug": "parcelproxy",
+    "description": "Cache npm, PyPI, or Go module downloads locally. Air-gapped environments, faster installs, no dependency on public registries during deploys.",
+    "default_port": 9700,
+    "repo": "stockyard-dev/stockyard-parcelproxy",
+    "category": "developer"
+  },
+  {
+    "name": "Parlor",
+    "slug": "parlor",
+    "description": "Drop a script tag on your site, your team answers chats from a dashboard. No Intercom account, no $74/mo per seat. Your conversations stay on your ser",
+    "default_port": 9790,
+    "repo": "stockyard-dev/stockyard-parlor",
+    "category": "creator"
+  },
+  {
+    "name": "Pasture",
+    "slug": "pasture",
+    "description": "Write content, schedule it for future publishing, auto-post to configured webhooks at the right time. Your editorial calendar without the $50/mo Buffe",
+    "default_port": 8730,
+    "repo": "stockyard-dev/stockyard-pasture",
+    "category": "creator"
+  },
+  {
+    "name": "Pathfinder",
+    "slug": "pathfinder",
+    "description": "Define URL rewrite rules, redirects, and proxy mappings via a dashboard instead of editing Nginx config files. For teams who hate touching nginx.conf.",
+    "default_port": 9740,
+    "repo": "stockyard-dev/stockyard-pathfinder",
+    "category": "developer"
+  },
+  {
+    "name": "Pennant",
+    "slug": "pennant",
+    "description": "Award points for actions, let users redeem them, track balances. For apps building engagement mechanics without a third-party loyalty platform.",
+    "default_port": 1009,
+    "repo": "stockyard-dev/stockyard-pennant",
+    "category": "finance"
+  },
+  {
+    "name": "Pipeline",
+    "slug": "pipeline",
+    "description": "Define data pipelines as DAGs, schedule them, monitor their execution, retry failures. Apache Airflow without the Kubernetes operator and the 2-hour s",
+    "default_port": 9140,
+    "repo": "stockyard-dev/stockyard-pipeline",
+    "category": "developer"
+  },
+  {
+    "name": "Plumb",
+    "slug": "plumb",
+    "description": "Log every migration run, when it ran, how long it took, whether it succeeded. Know the exact state of every database in your fleet.",
+    "default_port": 1001,
+    "repo": "stockyard-dev/stockyard-plumb",
+    "category": "developer"
+  },
+  {
+    "name": "Podium",
+    "slug": "podium",
+    "description": "Embed a feedback widget on any page, collect structured responses, tag and prioritize them. Canny charges $50/mo. This is a binary and a script tag.",
+    "default_port": 9820,
+    "repo": "stockyard-dev/stockyard-podium",
+    "category": "creator"
+  },
+  {
+    "name": "Pony Express",
+    "slug": "ponyexpress",
+    "description": "Define email templates, send via your own SMTP or SES account, track opens and clicks, manage unsubscribes. Your owned Mailchimp transactional tier wi",
+    "default_port": 8930,
+    "repo": "stockyard-dev/stockyard-ponyexpress",
+    "category": "creator"
+  },
+  {
+    "name": "Post",
+    "slug": "post",
+    "description": "Write posts in Markdown, publish them, set a custom domain. Ghost without the $25/mo hosting. Free tier for 10 posts, Pro at $0.99/mo for unlimited.",
+    "default_port": 9999,
+    "repo": "stockyard-dev/stockyard-post",
+    "category": "creator"
+  },
+  {
+    "name": "Prairie",
+    "slug": "prairie",
+    "description": "Boards, columns, cards, assignees, due dates. The Trello alternative for teams who want their project data on their own server. Clean, fast, no featur",
+    "default_port": 8820,
+    "repo": "stockyard-dev/stockyard-prairie",
+    "category": "operations"
+  },
+  {
+    "name": "Presskit",
+    "slug": "presskit",
+    "description": "Maintain a public press kit with logos, screenshots, bios, and press coverage links. Send journalists to one URL instead of answering the same email t",
+    "default_port": 9210,
+    "repo": "stockyard-dev/stockyard-presskit",
+    "category": "creator"
+  },
+  {
+    "name": "Probe",
+    "slug": "probe",
+    "description": "Inspect and analyze HTTP requests in real time. See headers, body, timing, and response codes for every request hitting your service. Charles Proxy wi",
+    "default_port": 9090,
+    "repo": "stockyard-dev/stockyard-probe",
+    "category": "developer"
+  },
+  {
+    "name": "Prospector",
+    "slug": "prospector",
+    "description": "Leads, stages, notes, follow-up dates, won/lost tracking. HubSpot CRM is free but sends all your data to HubSpot. This stays on your server.",
+    "default_port": 9880,
+    "repo": "stockyard-dev/stockyard-prospector",
+    "category": "finance"
+  },
+  {
+    "name": "Prospector II",
+    "slug": "prospector2",
+    "description": "Define scoring rules based on behavior and attributes, score incoming leads automatically, expose scores via API. Marketo starts at $895/mo.",
+    "default_port": 1016,
+    "repo": "stockyard-dev/stockyard-prospector2",
+    "category": "finance"
+  },
+  {
+    "name": "Pulpit",
+    "slug": "pulpit",
+    "description": "Build slide decks in Markdown, present from the browser, export to PDF. Reveal.js with a backend and a dashboard. Your presentation data doesn't live",
+    "default_port": 8950,
+    "repo": "stockyard-dev/stockyard-pulpit",
+    "category": "creator"
+  },
+  {
+    "name": "Quarry",
+    "slug": "quarry",
+    "description": "Collect logs from any service via syslog or HTTP, index them, search them instantly. Papertrail without the $7/mo just to keep logs for more than 48 h",
+    "default_port": 9100,
+    "repo": "stockyard-dev/stockyard-quarry",
+    "category": "operations"
+  },
+  {
+    "name": "Quartermaster",
+    "slug": "quartermaster",
+    "description": "Log every item you own \u2014 electronics, furniture, appliances \u2014 with purchase date, value, and warranty expiry. Insurance claims, moving, estate plannin",
+    "default_port": 1023,
+    "repo": "stockyard-dev/stockyard-quartermaster",
+    "category": "personal"
+  },
+  {
+    "name": "Quiver",
+    "slug": "quiver",
+    "description": "Save articles, books, and courses. Mark progress, take notes, track completion. The thing you mean to build in Notion but never actually use.",
+    "default_port": 9910,
+    "repo": "stockyard-dev/stockyard-quiver",
+    "category": "personal"
+  },
+  {
+    "name": "Rampart",
+    "slug": "rampart",
+    "description": "Maintain allow and deny lists, check IPs against known bad actor databases, expose a single lookup API. Security teams use this before every external",
+    "default_port": 1003,
+    "repo": "stockyard-dev/stockyard-rampart",
+    "category": "developer"
+  },
+  {
+    "name": "Rangeland",
+    "slug": "rangeland",
+    "description": "Create isolated workspaces for different teams or clients, each with their own data and users. The multi-tenancy layer your SaaS needs without buildin",
+    "default_port": 8960,
+    "repo": "stockyard-dev/stockyard-rangeland",
+    "category": "developer"
+  },
+  {
+    "name": "Registry",
+    "slug": "registry",
+    "description": "Host your Docker images and private npm/PyPI packages. Pull from your own registry instead of a public one. Your private Artifact Registry without the",
+    "default_port": 9220,
+    "repo": "stockyard-dev/stockyard-registry",
+    "category": "developer"
+  },
+  {
+    "name": "Relay",
+    "slug": "relay",
+    "description": "Forward incoming webhooks to localhost or internal services during development. No ngrok account, no tunnel, no data leaving your network. Your webhoo",
+    "default_port": 8620,
+    "repo": "stockyard-dev/stockyard-relay",
+    "category": "developer"
+  },
+  {
+    "name": "Roster",
+    "slug": "roster",
+    "description": "Your company org chart, contact list, and team finder \u2014 searchable, filterable, linkable. The internal phonebook that HR departments maintain in sprea",
+    "default_port": 8970,
+    "repo": "stockyard-dev/stockyard-roster",
+    "category": "operations"
+  },
+  {
+    "name": "Roundup",
+    "slug": "roundup",
+    "description": "Create tasks, assign them, track completion, organize by project. The focused Linear alternative for small teams who find Jira absurd but want somethi",
+    "default_port": 8700,
+    "repo": "stockyard-dev/stockyard-roundup",
+    "category": "operations"
+  },
+  {
+    "name": "Rustler",
+    "slug": "rustler",
+    "description": "Define scraping rules for any URL, schedule runs, store results in structured tables, export to CSV or JSON. Your own Apify without paying per scrape.",
+    "default_port": 8980,
+    "repo": "stockyard-dev/stockyard-rustler",
+    "category": "developer"
+  },
+  {
+    "name": "Saddlebag",
+    "slug": "saddlebag",
+    "description": "Upload, organize, and share files through a clean web interface. Your own internal S3 bucket browser with sharing links and access control. No Dropbox",
+    "default_port": 8990,
+    "repo": "stockyard-dev/stockyard-saddlebag",
+    "category": "operations"
+  },
+  {
+    "name": "Saloon",
+    "slug": "saloon",
+    "description": "Channels, direct messages, file sharing, search. The Slack alternative that doesn't send your team's conversations to a SaaS. No per-seat pricing, no",
+    "default_port": 8790,
+    "repo": "stockyard-dev/stockyard-saloon",
+    "category": "operations"
+  },
+  {
+    "name": "Salt Lick",
+    "slug": "saltlick",
+    "description": "Manage feature flags, roll out changes gradually, target users by segment. Self-hosted LaunchDarkly alternative. Free tier for 10 flags, Pro at $0.99/mo for unlimited.",
+    "default_port": 9999,
+    "repo": "stockyard-dev/stockyard-saltlick",
+    "category": "creator"
+  },
+  {
+    "name": "Scaffold",
+    "slug": "scaffold",
+    "description": "Define project templates, generate new projects from them via API or web UI. Your own create-react-app generator for any stack, with team-shared templ",
+    "default_port": 9120,
+    "repo": "stockyard-dev/stockyard-scaffold",
+    "category": "developer"
+  },
+  {
+    "name": "Scout",
+    "slug": "scout",
+    "description": "Point at a repo or a list of packages, scan for known vulnerabilities, get a report with severity and fix version. Runs on a schedule, alerts on new C",
+    "default_port": 8630,
+    "repo": "stockyard-dev/stockyard-scout",
+    "category": "developer"
+  },
+  {
+    "name": "Scribe",
+    "slug": "scribe",
+    "description": "Upload audio files, get back transcripts. Run locally with Whisper or connect to an API. Your meeting notes, interview transcripts, and voice memos \u2014",
+    "default_port": 9270,
+    "repo": "stockyard-dev/stockyard-scribe",
+    "category": "creator"
+  },
+  {
+    "name": "Seismograph",
+    "slug": "seismograph",
+    "description": "Your app POSTs errors, Seismograph deduplicates, groups, and alerts. Self-hosted Sentry for teams who can't send exception data to a third party.",
+    "default_port": 9680,
+    "repo": "stockyard-dev/stockyard-seismograph",
+    "category": "developer"
+  },
+  {
+    "name": "Semaphore",
+    "slug": "semaphore",
+    "description": "Set your status (focused, available, out), see your team's status at a glance, set auto-return times. Slack's status feature but on your own infrastru",
+    "default_port": 9810,
+    "repo": "stockyard-dev/stockyard-semaphore",
+    "category": "operations"
+  },
+  {
+    "name": "Sentinel",
+    "slug": "sentinel",
+    "description": "Define alerting rules, route them to email or webhook, suppress duplicates, track acknowledgments. PagerDuty for teams who want on-call without the $1",
+    "default_port": 8680,
+    "repo": "stockyard-dev/stockyard-sentinel",
+    "category": "operations"
+  },
+  {
+    "name": "Signalman",
+    "slug": "signalman",
+    "description": "Define rules against any HTTP data source, fire webhooks when conditions are met. No Grafana, no PagerDuty. Just rules and targets.",
+    "default_port": 1002,
+    "repo": "stockyard-dev/stockyard-signalman",
+    "category": "operations"
+  },
+  {
+    "name": "Silo",
+    "slug": "silo",
+    "description": "Define data boundaries between teams, clients, or services. Enforce access rules at the API level. The multi-tenant data layer your platform has alway",
+    "default_port": 0,
+    "repo": "stockyard-dev/stockyard-silo",
+    "category": "developer"
+  },
+  {
+    "name": "Smelter",
+    "slug": "smelter",
+    "description": "POST raw data in one format, get it back in another. JSON to CSV, XML to JSON, Markdown to HTML. No cloud function, no Lambda cold start.",
+    "default_port": 1004,
+    "repo": "stockyard-dev/stockyard-smelter",
+    "category": "developer"
+  },
+  {
+    "name": "Soapbox",
+    "slug": "soapbox",
+    "description": "Ask questions, answer them, vote, mark as resolved. The knowledge that lives in Slack DMs, made searchable and permanent.",
+    "default_port": 1010,
+    "repo": "stockyard-dev/stockyard-soapbox",
+    "category": "operations"
+  },
+  {
+    "name": "Spur",
+    "slug": "spur",
+    "description": "Define shell tasks, chain them together, schedule them, track their output. The Makefile with a web UI. Your ops playbook made executable and auditabl",
+    "default_port": 9010,
+    "repo": "stockyard-dev/stockyard-spur",
+    "category": "developer"
+  },
+  {
+    "name": "Stampede",
+    "slug": "stampede",
+    "description": "Round-robin or weighted traffic across multiple upstream backends. Health checks, failover, sticky sessions. HAProxy without the config file archaeolo",
+    "default_port": 9020,
+    "repo": "stockyard-dev/stockyard-stampede",
+    "category": "developer"
+  },
+  {
+    "name": "Steward",
+    "slug": "steward",
+    "description": "Submit expenses, attach receipts, approve or reject, export to CSV. Expensify charges $5/user/mo for this. One binary, your data.",
+    "default_port": 9840,
+    "repo": "stockyard-dev/stockyard-steward",
+    "category": "finance"
+  },
+  {
+    "name": "Strongbox",
+    "slug": "strongbox",
+    "description": "Store secrets encrypted at rest, share them with teammates by role, rotate them on a schedule, audit every access. Your 1Password Teams for infrastruc",
+    "default_port": 8610,
+    "repo": "stockyard-dev/stockyard-strongbox",
+    "category": "developer"
+  },
+  {
+    "name": "Sundial",
+    "slug": "sundial",
+    "description": "Start a timer, tag it to a project or client, stop it, see where your time actually goes. Toggl charges $9/mo. This is a binary with a dashboard. For",
+    "default_port": 9890,
+    "repo": "stockyard-dev/stockyard-sundial",
+    "category": "personal"
+  },
+  {
+    "name": "Surveyor",
+    "slug": "surveyor",
+    "description": "Build forms, embed them anywhere, collect responses, export data. Typeform without the $25/mo logic jump paywall and without Typeform having your surv",
+    "default_port": 9290,
+    "repo": "stockyard-dev/stockyard-surveyor",
+    "category": "creator"
+  },
+  {
+    "name": "Surveyor II",
+    "slug": "surveyor2",
+    "description": "Send surveys via email, collect scores, calculate NPS, track trends over time. Delighted charges $224/mo. This is an HTTP endpoint and a dashboard.",
+    "default_port": 1013,
+    "repo": "stockyard-dev/stockyard-surveyor2",
+    "category": "creator"
+  },
+  {
+    "name": "Switchboard",
+    "slug": "switchboard",
+    "description": "Register your services, expose a discovery API, route traffic to healthy instances. Consul without the HashiCorp license concerns and the steep learni",
+    "default_port": 9170,
+    "repo": "stockyard-dev/stockyard-switchboard",
+    "category": "developer"
+  },
+  {
+    "name": "Switchman",
+    "slug": "switchman",
+    "description": "Route production traffic between two versions of a service, shift percentages, monitor error rates, cut over or roll back. No Kubernetes required.",
+    "default_port": 9970,
+    "repo": "stockyard-dev/stockyard-switchman",
+    "category": "developer"
+  },
+  {
+    "name": "Tally",
+    "slug": "tally",
+    "description": "Increment counters, set gauges, track arbitrary metrics via HTTP. No SDK required \u2014 one POST to bump a counter. Embed in any script, webhook, or cron",
+    "default_port": 8640,
+    "repo": "stockyard-dev/stockyard-tally",
+    "category": "developer"
+  },
+  {
+    "name": "Telegraph",
+    "slug": "telegraph",
+    "description": "Route notifications from any source to any channel \u2014 email, SMS, webhook, Slack. Define routing rules, silence windows, and escalation paths. Your own",
+    "default_port": 9030,
+    "repo": "stockyard-dev/stockyard-telegraph",
+    "category": "operations"
+  },
+  {
+    "name": "Ticker",
+    "slug": "ticker",
+    "description": "POST metrics from any service, visualize them in real time, set alert thresholds. The one Datadog dashboard you actually use, owned by you at zero per",
+    "default_port": 9040,
+    "repo": "stockyard-dev/stockyard-ticker",
+    "category": "developer"
+  },
+  {
+    "name": "Tinderbox",
+    "slug": "tinderbox",
+    "description": "Receive a webhook, run a shell script, report the result. Not Jenkins (Java, heavy), not GitHub Actions (cloud). Dead simple pipeline runner for teams",
+    "default_port": 9670,
+    "repo": "stockyard-dev/stockyard-tinderbox",
+    "category": "developer"
+  },
+  {
+    "name": "Trailhead",
+    "slug": "trailhead",
+    "description": "Define habits, check in daily, visualize streaks and completion rates. Habitica without the game layer, Streaks without the iOS lock-in. Your goals on",
+    "default_port": 9380,
+    "repo": "stockyard-dev/stockyard-trailhead",
+    "category": "personal"
+  },
+  {
+    "name": "Trough",
+    "slug": "trough",
+    "description": "Reverse proxy that logs what each API call costs. Per-route spend breakdown, daily summaries, spend alerts, and anomaly detection. Single binary, self-hosted.",
+    "default_port": 9999,
+    "repo": "stockyard-dev/stockyard-trough",
+    "category": "developer"
+  },
+  {
+    "name": "Typeset",
+    "slug": "typeset",
+    "description": "Point at a directory of Markdown files, get a searchable documentation site. Docusaurus without the React build pipeline and the npm audit warnings ev",
+    "default_port": 9240,
+    "repo": "stockyard-dev/stockyard-typeset",
+    "category": "creator"
+  },
+  {
+    "name": "Viaduct",
+    "slug": "viaduct",
+    "description": "Route /v1/ and /v2/ to different upstream services, deprecate old versions gracefully, enforce version sunset dates. The thing you need when you have",
+    "default_port": 9660,
+    "repo": "stockyard-dev/stockyard-viaduct",
+    "category": "developer"
+  },
+  {
+    "name": "Watcher",
+    "slug": "watcher",
+    "description": "Watch directories for changes, trigger webhooks or shell commands when files are modified. The inotify wrapper with a dashboard. No cron, no polling \u2014",
+    "default_port": 8760,
+    "repo": "stockyard-dev/stockyard-watcher",
+    "category": "developer"
+  },
+  {
+    "name": "Watering Hole",
+    "slug": "wateringhole",
+    "description": "Discussion threads, voting, categories, user profiles. Discourse without the $100/mo hosting. A focused community space on your own infrastructure.",
+    "default_port": 9050,
+    "repo": "stockyard-dev/stockyard-wateringhole",
+    "category": "creator"
+  },
+  {
+    "name": "Waystation",
+    "slug": "waystation",
+    "description": "Log trips, itineraries, accommodation, expenses. See all your travel history in one place. For frequent travelers who want their data out of TripIt.",
+    "default_port": 9930,
+    "repo": "stockyard-dev/stockyard-waystation",
+    "category": "personal"
+  },
+  {
+    "name": "Windmill",
+    "slug": "windmill",
+    "description": "Connect your existing jobs and scripts, visualize their dependencies, see what ran and when. The DAG view for teams not ready for Airflow.",
+    "default_port": 1018,
+    "repo": "stockyard-dev/stockyard-windmill",
+    "category": "developer"
+  },
+  {
+    "name": "Wrangler",
+    "slug": "wrangler",
+    "description": "Define data pipelines as config, run them on schedule, transform and move data between sources. Self-hosted Airbyte alternative. Free tier for 2 pipelines, Pro at $1.99/mo for unlimited.",
+    "default_port": 9999,
+    "repo": "stockyard-dev/stockyard-wrangler",
+    "category": "developer"
+  }
+]
