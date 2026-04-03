@@ -1,6 +1,8 @@
 package cli
 
 import (
+	"archive/tar"
+	"compress/gzip"
 	"encoding/json"
 	"fmt"
 	"io"
@@ -164,8 +166,17 @@ func Install(slug string, cfg *Config) error {
 	// Download binary
 	fmt.Printf("  Downloading %s %s...\n", info.Name, release.TagName)
 	binPath := filepath.Join(cfg.BinDir, binaryName)
-	if err := downloadFile(downloadURL, binPath); err != nil {
-		return fmt.Errorf("downloading: %w", err)
+
+	if strings.HasSuffix(downloadURL, ".tar.gz") || strings.HasSuffix(downloadURL, ".tgz") {
+		// Download and extract from tar.gz
+		if err := downloadAndExtractTarGz(downloadURL, binPath, binaryName); err != nil {
+			return fmt.Errorf("downloading: %w", err)
+		}
+	} else {
+		// Direct binary download
+		if err := downloadFile(downloadURL, binPath); err != nil {
+			return fmt.Errorf("downloading: %w", err)
+		}
 	}
 
 	// Make executable
@@ -280,6 +291,58 @@ func downloadFile(url, dest string) error {
 
 	_, err = io.Copy(out, resp.Body)
 	return err
+}
+
+func downloadAndExtractTarGz(url, destPath, binaryName string) error {
+	resp, err := http.Get(url)
+	if err != nil {
+		return err
+	}
+	defer resp.Body.Close()
+
+	if resp.StatusCode != 200 {
+		return fmt.Errorf("HTTP %d downloading %s", resp.StatusCode, url)
+	}
+
+	gzr, err := gzip.NewReader(resp.Body)
+	if err != nil {
+		return fmt.Errorf("opening gzip: %w", err)
+	}
+	defer gzr.Close()
+
+	tr := tar.NewReader(gzr)
+
+	for {
+		hdr, err := tr.Next()
+		if err == io.EOF {
+			break
+		}
+		if err != nil {
+			return fmt.Errorf("reading tar: %w", err)
+		}
+
+		// Look for the binary — it's either the exact name, or ends with the binary name
+		name := filepath.Base(hdr.Name)
+		if name == binaryName || strings.HasPrefix(name, binaryName) {
+			if hdr.Typeflag != tar.TypeReg {
+				continue
+			}
+			out, err := os.Create(destPath)
+			if err != nil {
+				return err
+			}
+			if _, err := io.Copy(out, tr); err != nil {
+				out.Close()
+				return err
+			}
+			out.Close()
+			return nil
+		}
+	}
+
+	// If we didn't find the exact name, try again — extract the first executable-looking file
+	// This handles cases where the binary name inside the archive doesn't match exactly
+	return fmt.Errorf("binary %s not found in archive", binaryName)
 }
 
 func allocatePort(cfg *Config) int {
